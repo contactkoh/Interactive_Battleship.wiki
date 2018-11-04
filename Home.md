@@ -23,7 +23,7 @@
 - Pan and Tilt Servo motors. Buttons. Proximity & Ambient sensor
 - Arduino Uno
 - Batteries (9v) 
-- Laser beam holder or casing (current plan is to use a robot action figure head or a beam rifle held by a robot or a battleship.  The head of the robot will likely be a popular Japaneses animation robot character Zaku or Gundam plamodel head part purchased, which we will customize (drill/resize/reshape to embed our electronic parts) 
+- Laser beam holder or casing (current plan is to use a robot action figure head or a beam rifle held by a robot or a battleship.  The head of the robot will likely be a popular Japaneses animation robot character Zaku or Gundam plamodel head part purchased, which we will customize (drill/resize/reshape to embed our electronic parts) . The torso of the robot or turret can house the arduino board and electronics. We may laser cut or 3d print the casing.
 
 One idea is to have the laser pointer mounting servo (pan and tilt) as a plamodel-like shoulder mounted rifle beam.
 Ideas also came from below-google search results,
