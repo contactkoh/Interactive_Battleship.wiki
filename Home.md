@@ -34,11 +34,11 @@ Ideas also came from below-google search results,
 
 as well as some of the personal collections.
 
-![sketch](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180729_225711.jpg)
+![sketch](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180729_225711.jpg =250x250)
 
-![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180703_114648.jpg)
+![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180703_114648.jpg =250x250)
 
-![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180909_223236.jpg)
+![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180909_223236.jpg =250x250)
 
 ## Interaction plan: 
 - People can play the popular game (rules similar to the Battleship) using our interactive Target board(e.g. 10x10 LED lights) gets hit by the laser pointer beam (mounted on the pan and tilt servo motors) controlled by the players. 
