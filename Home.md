@@ -1,0 +1,26 @@
+Project Idea:  _**Interactive Battleship**_
+
+Team: 
+* Chris Brownell	       ckb77
+* Hongyun(Kevin) Oh          ho247
+
+Rough form: 
+- We aim to create a fun and interactive battleship game. 
+- Using rows and columns of LED lights (E.g. 10x10) that represent the target board). 
+- Using Pan and Tilt Servo motored Laser Beam (as a toy) that can be interacted by the players. 
+- Using Proximity and Ambient sensor for interacting with the game environment. 
+
+Expected parts: 
+- 10x10 (current plan) LEDs representing the targets. The set of LED lights will represent a display of the targets(hit/miss/unexplored)
+- A Case or frame that can hold the LEDs
+- Pan and Tilt Servo motors. Buttons. Proximity & Ambient sensor
+- Arduino Uno
+- Batteries (9v) 
+- Laser beam holder or casing (current plan is to use a robot action figure head or a beam rifle held by a robot or a battleship.  The head of the robot will likely be a popular Japaneses animation robot character Zaku or Gundam plamodel head part purchased, which we will customize (drill/resize/reshape to embed our electronic parts) 
+
+Interaction plan: 
+- People can play the popular game (rules similar to the Battleship) using our interactive Target board(e.g. 10x10 LED lights) gets hit by the laser pointer beam (mounted on the pan and tilt servo motors) controlled by the players. 
+Our current plan includes use of voice recognized command to control the laser pointer beam or other means (e.g. two potentiometer, joystick, etc). 
+- The player is able to hit the target LED lights on the target board by pressing the button to aim & shoot at particular LED targets. Where the player has pointed the laser pointer may be recognized for instance by the pre-defined coordinates on the servo motors that holds the laser pointer. (e.g.  Pan and tilt angle @ 90 degree corresponding to the center LED light (5,5) in 10x10 LEDs target).
+- Different events can be implemented (E.g. Sound at firing the laser pointer, and hit on the LED). 
+- Different Items can be sold separately. e.g. The Laser beam can be activated with the separately sold Activator units, such as a Robot head containing the proximity sensor and radar-like mono-eye, a Battleship Turret containing the proximity sensor and battleship radar.  These Activator units could activate the laser beam only at certain distances from the target LED board, making the use of the laser beam restricted to aim at the provided-game board and at certain distances. 
