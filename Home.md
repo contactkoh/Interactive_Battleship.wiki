@@ -9,13 +9,13 @@
 - Using rows and columns of LED lights (E.g. 10x10) that represent the target board). 
 - Using Pan and Tilt Servo motored Laser Beam (as a toy) that can be interacted by the players. 
 - Using Proximity and Ambient sensor for interacting with the game environment. 
-![11](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181103_130751.jpg)
 ![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_155513.jpg)
 ![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_155715.jpg)
 ![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_160942.jpg)
 ![4](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181104_094734.jpg)
 ![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181104_095201.jpg)
 ![6](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181104_123956.jpg)
+![11](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181103_130751.jpg)
 
 ## Expected parts: 
 - 10x10 (current plan) LEDs representing the targets. The set of LED lights will represent a display of the targets(hit/miss/unexplored)
@@ -30,15 +30,14 @@ Ideas also came from below-google search results,
 
 ![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181101_104032.jpg)
 
-![6](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181101_103903.jpg)
+as well as some personal collection.
 
-as well as some of the personal collections.
+<img src="https://github.com/contactkoh/Interactive_Battleship/blob/master/20180729_225711.jpg" width="350">
 
-![sketch](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180729_225711.jpg =250x250)
+<img src="https://github.com/contactkoh/Interactive_Battleship/blob/master/20180703_114648.jpg" width="350">
 
-![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180703_114648.jpg =250x250)
+<img src="https://github.com/contactkoh/Interactive_Battleship/blob/master/20180909_223236.jpg" width="350">
 
-![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/20180909_223236.jpg =250x250)
 
 ## Interaction plan: 
 - People can play the popular game (rules similar to the Battleship) using our interactive Target board(e.g. 10x10 LED lights) gets hit by the laser pointer beam (mounted on the pan and tilt servo motors) controlled by the players. 
