@@ -45,3 +45,11 @@ Our current plan includes use of voice recognized command to control the laser p
 - The player is able to hit the target LED lights on the target board by pressing the button to aim & shoot at particular LED targets. Where the player has pointed the laser pointer may be recognized for instance by the pre-defined coordinates on the servo motors that holds the laser pointer. (e.g.  Pan and tilt angle @ 90 degree corresponding to the center LED light (5,5) in 10x10 LEDs target).
 - Different events can be implemented (E.g. Sound at firing the laser pointer, and hit on the LED). 
 - Different Items can be sold separately. e.g. The Laser beam can be activated with the separately sold Activator units, such as a Robot head containing the proximity sensor and radar-like mono-eye, a Battleship Turret containing the proximity sensor and battleship radar.  These Activator units could activate the laser beam only at certain distances from the target LED board, making the use of the laser beam restricted to aim at the provided-game board and at certain distances. 
+
+## Prioritized Tasks
+1. Arduino code to handle 3 states: Waiting for command; Repositioning laser; Shoot & Respond
+1. Android code to get cell target, send via bluetooth to Arduino
+1. Mapping of cell address to servo x,y for laser
+1. Mapping of "hit" vs "miss" on board
+1. Physical laser enclosure 
+1. Create 10x10 LED Matrix
