@@ -36,9 +36,6 @@ as well as some personal collection.
 
 <img src="https://github.com/contactkoh/Interactive_Battleship/blob/master/20180703_114648.jpg" width="350">
 
-<img src="https://github.com/contactkoh/Interactive_Battleship/blob/master/20180909_223236.jpg" width="350">
-
-
 ## Interaction plan: 
 - People can play the popular game (rules similar to the Battleship) using our interactive Target board(e.g. 10x10 LED lights) gets hit by the laser pointer beam (mounted on the pan and tilt servo motors) controlled by the players. 
 Our current plan includes use of voice recognized command to control the laser pointer beam or other means (e.g. two potentiometer, joystick, etc). 
@@ -49,6 +46,9 @@ Our current plan includes use of voice recognized command to control the laser p
 
 ## Prioritized Tasks
 1. Arduino code to handle 3 states: Waiting for command; Repositioning laser; Shoot & Respond
+* For shoot and respond effect, we wanted to add some authentic feel. First, we will use YX5300 Serial MP3 player that hooks up to our arduino. We set the serial ports up and add the sound files (free sound files) onto the microSD card. (reference: http://acoptex.com/project/235/basics-project-051a-serial-mp3-player-module-by-catalex-at-acoptexcom/#sthash.JNcHNTMu.03IrlyVR.dpbs) 
+ We also add recoil action when the shooting is emulated. We do this by rotating the tilting servo up (e.g. by 10 ) and down to the same position.  We will also add a blink LED upon shooting event. 
+
 1. Android code to get cell target, send via bluetooth to Arduino
 1. Mapping of cell address to servo x,y for laser
 1. Mapping of "hit" vs "miss" on board
