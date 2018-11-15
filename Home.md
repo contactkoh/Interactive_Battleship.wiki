@@ -9,8 +9,6 @@
 - Using rows and columns of LED lights (E.g. 10x10) that represent the target board). 
 - Using Pan and Tilt Servo motored Laser Beam (as a toy) that can be interacted by the players. 
 - Using Proximity and Ambient sensor for interacting with the game environment. 
-![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_155513.jpg)
-![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_155715.jpg)
 ![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181031_160942.jpg)
 ![4](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181104_094734.jpg)
 ![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/20181104_095201.jpg)
