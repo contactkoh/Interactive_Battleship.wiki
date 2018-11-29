@@ -51,3 +51,6 @@ Our current plan includes use of voice recognized command to control the laser p
 1. Mapping of "hit" vs "miss" on board
 1. Physical laser enclosure 
 1. Create 10x10 LED Matrix
+
+
+[Next Page- Building Final Product](https://github.com/contactkoh/Interactive_Battleship/wiki/Building-Final-Product)
