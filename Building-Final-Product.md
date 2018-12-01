@@ -18,3 +18,22 @@ Images below show this process in the earlier to later order.
 ![9-2](https://github.com/contactkoh/Interactive_Battleship/blob/master/9-2.jpg)
 
 
+But the bottom part was not matching. 
+So, we decided to build it as well.  It was more challenging because it had to be strong enough to buttress the motors and the upper body.  I used a cheap toy part (a green plastic crayola toy part) for supporting the motors. 
+
+Images below show this process.
+![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/A.jpg)
+![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/B.jpg)
+![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/C.jpg)
+![4](https://github.com/contactkoh/Interactive_Battleship/blob/master/D.jpg)
+![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/E.jpg)
+![6](https://github.com/contactkoh/Interactive_Battleship/blob/master/F.jpg)
+
+![Video of the Robot working](https://youtu.be/yXLiPiUXZBs)
+
+
+We also built the app (source files attached) and added functionality and details. 
+
+![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/splash.jpg)
+![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/main.jpg)
+
