@@ -29,7 +29,7 @@ Images below show this process.
 ![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/E.jpg)
 ![6](https://github.com/contactkoh/Interactive_Battleship/blob/master/F.jpg)
 
-![Video of the Robot working](https://youtu.be/yXLiPiUXZBs)
+- Video of working product (fully assembled):  [Working](https://youtu.be/yXLiPiUXZBs)
 
 
 We also built the app (source files attached) and added functionality and details. 
