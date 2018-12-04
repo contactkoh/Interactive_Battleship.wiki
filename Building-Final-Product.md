@@ -29,11 +29,16 @@ Images below show this process.
 ![5](https://github.com/contactkoh/Interactive_Battleship/blob/master/E.jpg)
 ![6](https://github.com/contactkoh/Interactive_Battleship/blob/master/F.jpg)
 
-- Video of working product (fully assembled):  [Working](https://youtu.be/yXLiPiUXZBs)
+- Video of working process (fully assembled):  [Working](https://youtu.be/yXLiPiUXZBs)
+
+Final Product with interactive robot and Led board target that lights up the hits(Red) and misses(white). 
+
+- Video of working Final Product with LED Board (fully assembled):  [Working](https://youtu.be/A3O4sv8m7g4)
 
 
 We also built the app (source files attached) and added functionality and details. 
 
 ![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/splash.jpg)
 ![2](https://github.com/contactkoh/Interactive_Battleship/blob/master/main.jpg)
+![3](https://github.com/contactkoh/Interactive_Battleship/blob/master/main2.jpg)
 
