@@ -1,5 +1,10 @@
 # Building Final Product:  _**Interactive Battleship**_
 
+LED board with interactive LED strips (that can be controlled via arduino, showing red for hits and white for misses) has been also built up for our project. 
+
+![1](https://github.com/contactkoh/Interactive_Battleship/blob/master/led_board.jpg)
+
+
  Laser-cut Parts and Putting them together
 * We used a lot of laser-cut parts for both the Robot and LED board. 
 * We used a vector image file to print out the robot that holds the servo motors 
