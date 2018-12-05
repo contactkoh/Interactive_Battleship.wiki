@@ -36,3 +36,7 @@ So, we decided to build a new bottom for the robot as well.  It was more challen
 ## Video of Working Robot
 
 [Fully Assembled Robot Video](https://youtu.be/yXLiPiUXZBs)
+
+## Up Next
+
+[4. Bringing Everything Together](https://github.com/contactkoh/Interactive_Battleship/wiki/Building-Final-Product)
