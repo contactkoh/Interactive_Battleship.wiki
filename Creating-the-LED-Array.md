@@ -63,11 +63,11 @@ The net result was the following:
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_6905.JPG)
 
+## 3. The Final Board
+
 To complete the board, we needed to enclose everything in the blue acrylic box, and glue the box together. 
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_9798.JPG)
-
-## 3. The Final Board
 
 Once all the laser cutting, soldering, testing, and gluing was done, we had a working 10x10 LED matrix with the ability to send any color value to any individual diode. 
 
