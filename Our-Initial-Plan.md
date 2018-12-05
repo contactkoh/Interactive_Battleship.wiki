@@ -1,5 +1,5 @@
 ## Concept Drawing:
-!(Pic)[https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_6072top.jpeg]
+![Pic](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_6072top.jpeg)
 
 ## Rough form: 
 - We aim to create a fun and interactive battleship game. 
