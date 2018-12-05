@@ -1,6 +1,6 @@
 # Final Project:  _**Interactive Battleship**_
 
-!(Pic)[https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_9956.JPG]
+![Pic](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_9956.JPG)
 
 ## Team: 
 * Chris Brownell -- ckb77
