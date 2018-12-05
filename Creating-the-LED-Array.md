@@ -73,7 +73,7 @@ Once all of this was done, we had a working 10x10 LED matrix, with the ability t
 
 
 ## Up Next
-
+[3. Creating the Laser Robot](https://github.com/contactkoh/Interactive_Battleship/wiki/Creating-the-Laser-Robot)
 
 
 
