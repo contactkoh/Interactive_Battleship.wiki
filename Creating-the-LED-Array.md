@@ -7,6 +7,7 @@ Materials used:
 * 3mm blue acrylic sheet from Canal Plastics
 * 1mm translucent white acrylic sheet from Canal Plastics
 * Hardboard/fiberboard found in the Maker Lab
+* White foamboard from Duane Reade
 * Numerous wires from the class cart
 
 ## 1. Laser Cutting the Board
@@ -21,9 +22,14 @@ Once the cardboard had been cut, we mounted one LED with hot glue, and provided 
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_5294.JPG)
 
-Once we had proven that the core functionality worked, we cut the same pattern (see svg here) out of hardboard that we found in the Maker Lab's "cast-off materials" box, and glued on a row of 10 RGB LEDs:
+Once we had proven that the core functionality worked, we cut the same pattern (see svg [here](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/LED_Board_Final.svg)) out of hardboard that we found in the Maker Lab's "cast-off materials" box, and glued on a row of 10 RGB LEDs:
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_2953.JPG)
+
+We also laser cut the following:
+* A blue acrylic housing for the board (svg [here](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/bluebox_DID.svg))
+* A white acrylic covering for the LEDs (svg [here](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/whitebox_DID.svg))
+* An inner grid of foam board to support the white acrylic cover (svg [here](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/innergrid_DID.svg))
 
 ## 2. Soldering and Wiring
 
@@ -41,9 +47,32 @@ Once the first row was complete, we ran the Neopixel strandtest code with great 
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_6429.JPG)
 
-At this point, we wanted to ensure that the translucent acrylic was going to be effective at diffusing the LED light, so we cut the "crosshatching" out of foam board (see svg here) and placed it on top of this first row of LEDs:
+At this point, we wanted to ensure that the translucent acrylic was going to be effective at diffusing the LED light, so we placed the foamboard inner grid on top of this first row of LEDs:
 
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_1694.JPG)
+
+![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/GridTest.png)
+
+Satisfied with the look of our first row, we continued with the soldering. This effort took several more days in the Maker Lab, but at the end of it all, we had:
+* glued 10 power rails and 10 ground rails onto the back of the board, connected with red and black color-coded connectors
+* run 9 row-connecting wires (color-coded blue) from LED 10 of each row to LED 1 of the next
+* connected 100 LEDs to the closest power and ground rails
+* soldered 90 in-row LED connections
+
+The net result was the following:
+
+![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_6905.JPG)
+
+To complete the board, we needed to enclose everything in the blue acrylic box, and glue the box together. 
+
+![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_9798.JPG)
+
+Once all of this was done, we had a working 10x10 LED matrix, with the ability to send any color value to any individual diode. 
+
+![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_7515.JPG)
+
+
+
 
 
 
