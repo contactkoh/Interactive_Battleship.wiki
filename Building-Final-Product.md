@@ -38,8 +38,9 @@ Images below show this process.
 
 Final Product with interactive robot and Led board target that lights up the hits(Red) and misses(white). 
 
-- Video of working Final Product with LED Board (fully assembled):  [Working](https://youtu.be/A3O4sv8m7g4)
+- Video of working Final Product with LED Board (fully assembled) 1:  [Working](https://youtu.be/A3O4sv8m7g4)
 
+- Video of working Final Product with LED Board (fully assembled) 2:  [Working](https://youtu.be/aWbdIgJDJ4g)
 
 We also built the app (source files attached) and added functionality and details. 
 
