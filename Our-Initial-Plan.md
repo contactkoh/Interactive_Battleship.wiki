@@ -39,7 +39,7 @@ One idea is to have the laser pointer mounted within a laser gun that is held by
 ## Interaction plan: 
 - People can play the popular game (rules similar to the Battleship) using our Interactive Target board (e.g. 10x10 LED lights). The players select a space on the board they want to shoot, at which point the laser beam (mounted on the pan and tilt servo motors) hits that space and the board reveals whether it is a HIT or a MISS. 
 - Our current plan includes use of voice recognized command to control the laser pointer beam or other means (e.g. buttons, joystick). 
-- Different events can be implemented (E.g. Play a sound when firing the laser pointer, play a different sound when the LED on the game board lights up). 
+- Different events can be implemented (e.g. Play a sound when firing the laser pointer, play a different sound when the LED on the game board lights up). 
 - Different items can be sold separately. e.g. the laser beam can be activated with the separately sold Activator units, such as a Robot head containing the proximity sensor and radar-like mono-eye, a Battleship Turret containing the proximity sensor and battleship radar.  These Activator units could activate the laser beam only at certain distances from the target LED board, making the use of the laser beam restricted to aim at the provided-game board and at certain distances. 
 
 ## Prioritized Tasks
