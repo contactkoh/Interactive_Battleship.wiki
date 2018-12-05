@@ -1,4 +1,4 @@
-# Our Concept for the Game Board
+## Our Concept for the Game Board
 
 To replicate the 10x10 game board from the classic board game Battleship, we wanted to create a sleek board that looked professional and engaging. We found a [tutorial](https://www.instructables.com/id/Make-Your-Own-10x10-LED-Matrix/) online and used it as the basis for our design. Below is a walkthrough of our process.
 
