@@ -72,6 +72,7 @@ Once all of this was done, we had a working 10x10 LED matrix, with the ability t
 ![Cardboard](https://github.com/contactkoh/Interactive_Battleship/blob/master/CBPhotos/IMG_7515.JPG)
 
 
+## Up Next
 
 
 
